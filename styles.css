@@ -405,15 +405,14 @@ a {
   color: var(--ivory-50);
 }
 
-.panel-hidden {
-  display: none;
-}
-
-/* Architecture + Case Cards */
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
+}
+
+.panel-hidden {
+  display: none;
 }
 
 .card {
