@@ -16,256 +16,268 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 10733 >>
+<< /Length 10918 >>
 stream
 0.06 0.15 0.30 rg
 0.00 835.39 595.28 6.50 re f
 0.05 0.12 0.25 rg
 BT /F2 18.0 Tf 31.63 809.89 Td (ARCHITECTING DETERMINISTIC AI IN ENTERPRISE FINANCE) Tj ET
 0.15 0.29 0.50 rg
-BT /F2 9.5 Tf 77.21 789.58 Td (Devansh Agrawal  |  Executive Case Study  |  Finance Transformation, SAP S/4HANA & Agentic AI) Tj ET
+BT /F2 9.4 Tf 79.53 788.97 Td (Devansh Agrawal  |  Executive Case Study  |  Finance Transformation, SAP S/4HANA & Agentic AI) Tj ET
 0.945 0.958 0.978 rg
-36.00 762.88 523.28 15.50 re f
+36.00 762.28 523.28 15.20 re f
 0.80 0.85 0.92 RG 0.5 w
-36.00 762.88 523.28 15.50 re S
+36.00 762.28 523.28 15.20 re S
 0.16 0.20 0.26 rg
-BT /F1 8.6 Tf 41.28 767.38 Td (Manager - Finance Transformation & Strategy, Walmart    •    MBA, IIT Delhi    •    +91-9453493008    •    dev.agrawal1996@gmail.com) Tj ET
+BT /F1 8.4 Tf 67.37 766.68 Td (Manager - Finance Transformation & Strategy, Walmart   •   MBA, IIT Delhi   •   +91-9453493008   •   devansh2396.github.io) Tj ET
 0.948 0.962 0.984 rg
-36.00 734.17 523.28 14.00 re f
+36.00 733.75 523.28 13.80 re f
 0.07 0.18 0.38 rg
-36.00 734.17 3.50 14.00 re f
+36.00 733.75 3.50 13.80 re f
 0.06 0.16 0.34 rg
-BT /F2 9.1 Tf 44.50 737.97 Td (1. THE ENTERPRISE FINANCE AI PROBLEM) Tj ET
+BT /F2 9.0 Tf 44.50 737.45 Td (1. THE ENTERPRISE FINANCE AI PROBLEM) Tj ET
 0.74 0.80 0.88 RG 0.6 w
-36.00 734.17 m 559.28 734.17 l S
+36.00 733.75 m 559.28 733.75 l S
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 716.67 Td (Most finance AI pilots stall before production because teams let probabilistic language models perform arithmetic, aggregate) Tj ET
+BT /F1 8.9 Tf 36.00 716.36 Td (Most finance AI pilots stall before production because teams let probabilistic language models perform arithmetic, aggregate) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 699.86 Td (sub-ledgers, or infer accounting logic without audit lineage. In global close and FP&A environments spanning multi-currency) Tj ET
+BT /F1 8.9 Tf 36.00 698.69 Td (sub-ledgers, or infer accounting logic without audit lineage. In global close and FP&A environments spanning multi-currency) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 683.05 Td (entities,) Tj ET
+BT /F1 8.9 Tf 36.00 681.01 Td (entities,) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.9 Tf 69.81 683.05 Td (even a 0.1% hallucination or un-reconciled variance breaks CFO trust) Tj ET
+BT /F2 8.9 Tf 69.81 681.01 Td (even a 0.1% hallucination or un-reconciled variance breaks CFO trust) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 369.41 683.05 Td (and pushes analysts back into manual) Tj ET
+BT /F1 8.9 Tf 369.41 681.01 Td (and pushes analysts back into manual) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 666.25 Td (spreadsheet reconciliations.) Tj ET
+BT /F1 8.9 Tf 36.00 663.33 Td (spreadsheet reconciliations.) Tj ET
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 645.24 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 641.23 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 645.24 Td (Design Rule:) Tj ET
+BT /F2 8.8 Tf 46.50 641.23 Td (Design Rule:) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 104.00 645.24 Td (Never use an LLM for ledger math. Separate) Tj ET
+BT /F1 8.8 Tf 103.67 641.23 Td (Never use an LLM for ledger math. Separate) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 283.97 645.24 Td (deterministic computation) Tj ET
+BT /F2 8.8 Tf 282.63 641.23 Td (deterministic computation) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 398.69 645.24 Td (\(SQL, Python, SAP S/4HANA controls\)) Tj ET
+BT /F1 8.8 Tf 396.70 641.23 Td (\(SQL, Python, SAP S/4HANA controls\)) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 628.99 Td (from) Tj ET
+BT /F1 8.8 Tf 46.50 624.29 Td (from) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 67.17 628.99 Td (probabilistic orchestration) Tj ET
+BT /F2 8.8 Tf 67.05 624.29 Td (probabilistic orchestration) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 182.90 628.99 Td (\(routing workflows, explaining materiality drivers, and drafting executive commentary\).) Tj ET
+BT /F1 8.8 Tf 182.13 624.29 Td (\(routing workflows, explaining materiality drivers, and drafting executive commentary\).) Tj ET
 0.948 0.962 0.984 rg
-36.00 584.32 523.28 14.00 re f
+36.00 579.41 523.28 13.80 re f
 0.07 0.18 0.38 rg
-36.00 584.32 3.50 14.00 re f
+36.00 579.41 3.50 13.80 re f
 0.06 0.16 0.34 rg
-BT /F2 9.1 Tf 44.50 588.12 Td (2. PRODUCTION HYBRID ARCHITECTURE \(WALMART FINANCE TRANSFORMATION\)) Tj ET
+BT /F2 9.0 Tf 44.50 583.11 Td (2. PRODUCTION HYBRID ARCHITECTURE \(WALMART EAM FINANCE TRANSFORMATION\)) Tj ET
 0.74 0.80 0.88 RG 0.6 w
-36.00 584.32 m 559.28 584.32 l S
+36.00 579.41 m 559.28 579.41 l S
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 566.81 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 562.02 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 566.81 Td (Deterministic Core Layer:) Tj ET
+BT /F2 8.8 Tf 46.50 562.02 Td (Deterministic Core Layer:) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 158.25 566.81 Td (Architected cloud data pipelines integrated directly with) Tj ET
+BT /F1 8.8 Tf 157.62 562.02 Td (Architected cloud data pipelines integrated with) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 379.54 566.81 Td (SAP S/4HANA) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 442.51 566.81 Td (to normalize entity) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 550.57 Td (hierarchies, compute exact P&L flux bridges, and flag SLA/working-capital exceptions with 100% numeric traceability across) Tj ET
+BT /F2 8.8 Tf 346.48 562.02 Td (SAP S/4HANA Enterprise Asset Management) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 534.32 Td (multiple global markets.) Tj ET
+BT /F2 8.8 Tf 46.50 545.08 Td (\(EAM\)) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 74.96 545.08 Td (and capital/fixed-asset ledgers to normalize entity hierarchies, compute exact P&L flux bridges, and flag SLA exceptions) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 46.50 528.14 Td (with 100% numeric traceability across multi-market global operations.) Tj ET
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 515.55 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 508.84 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 515.55 Td (Agentic AI Exception & Narrative Layer:) Tj ET
+BT /F2 8.8 Tf 46.50 508.84 Td (Agentic AI Exception & Narrative Layer:) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 218.47 515.55 Td (Deployed) Tj ET
+BT /F1 8.8 Tf 217.50 508.84 Td (Deployed) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 259.56 515.55 Td (agentic AI models) Tj ET
+BT /F2 8.8 Tf 258.36 508.84 Td (agentic AI workflows) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 338.96 515.55 Td (that ingest structured variance vectors from the) Tj ET
+BT /F1 8.8 Tf 349.68 508.84 Td (that ingest structured variance vectors from the) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 499.31 Td (deterministic engine, surface materiality anomalies ahead of leadership cycles, and synthesize audit-ready variance narratives) Tj ET
+BT /F1 8.8 Tf 46.50 491.90 Td (deterministic Python/SQL engine, isolate materiality anomalies ahead of Finance Director & VP reviews, and synthesize) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 483.06 Td (with source document lineage.) Tj ET
+BT /F1 8.8 Tf 46.50 474.96 Td (audit-ready commentary with source-ledger lineage.) Tj ET
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 464.29 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 455.66 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 464.29 Td (Executive Decision Intelligence:) Tj ET
+BT /F2 8.8 Tf 46.50 455.66 Td (Executive Decision Intelligence & Impact:) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 185.64 464.29 Td (Coupled the workflow engine to automated) Tj ET
+BT /F1 8.8 Tf 224.94 455.66 Td (Coupled the engine to automated) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 358.15 464.29 Td (Power BI and Python) Tj ET
+BT /F2 8.8 Tf 359.37 455.66 Td (Power BI and Python) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 450.49 464.29 Td (reporting suites, giving) Tj ET
+BT /F1 8.8 Tf 451.18 455.66 Td (reporting suites, cutting) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 448.05 Td (finance leadership real-time SLA and P&L movement visibility without spreadsheet bottlenecks.) Tj ET
-0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 429.28 Td (•) Tj ET
+BT /F1 8.8 Tf 46.50 438.72 Td (manual review effort by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 429.28 Td (Production Impact:) Tj ET
+BT /F2 8.8 Tf 141.80 438.72 Td (35%,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 130.86 429.28 Td (Cut manual analyst review effort by) Tj ET
+BT /F1 8.8 Tf 164.83 438.72 Td (eliminating) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 274.49 429.28 Td (~35%,) Tj ET
+BT /F2 8.8 Tf 210.13 438.72 Td (30%) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 302.64 429.28 Td (reduced manual workflow touchpoints by) Tj ET
+BT /F1 8.8 Tf 230.69 438.72 Td (of manual workflow touchpoints across Global Tech and controllership handoffs,) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 46.50 421.77 Td (and compressing P&L variance-bridge turnaround from multi-day cycles to) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 467.67 429.28 Td (~30%) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 493.33 429.28 Td (across global) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 413.04 Td (entities, and compressed executive P&L variance-bridge turnaround from) Tj ET
-0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 338.96 413.04 Td (days to same-day visibility.) Tj ET
+BT /F2 8.8 Tf 342.74 421.77 Td (same-day visibility.) Tj ET
 0.948 0.962 0.984 rg
-36.00 368.36 523.28 14.00 re f
+36.00 376.89 523.28 13.80 re f
 0.07 0.18 0.38 rg
-36.00 368.36 3.50 14.00 re f
+36.00 376.89 3.50 13.80 re f
 0.06 0.16 0.34 rg
-BT /F2 9.1 Tf 44.50 372.16 Td (3. COMMERCIAL FINANCE & WORKING-CAPITAL INTELLIGENCE \(ADANI PORTS & P&G\)) Tj ET
+BT /F2 9.0 Tf 44.50 380.59 Td (3. COMMERCIAL CONTROLLING & SYSTEMS AUTOMATION \(ADANI PORTS, VA TECH WABAG & P&G\)) Tj ET
 0.74 0.80 0.88 RG 0.6 w
-36.00 368.36 m 559.28 368.36 l S
+36.00 376.89 m 559.28 376.89 l S
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 350.86 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 359.51 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 350.86 Td (SAP & Coupa Receivables Governance \(Adani Ports\):) Tj ET
+BT /F2 8.8 Tf 46.50 359.51 Td (SAP & Coupa Portfolio Governance \(Adani Ports and SEZ\):) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 277.20 350.86 Td (Tightened commercial billing, credit controls, and dispute routing) Tj ET
+BT /F1 8.8 Tf 299.13 359.51 Td (Tightened billing, credit controls, and contract underwriting) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 334.61 Td (across) Tj ET
+BT /F1 8.8 Tf 46.50 342.56 Td (across a) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 75.63 334.61 Td (SAP and Coupa,) Tj ET
+BT /F2 8.8 Tf 82.89 342.56 Td ($25M+ \(INR 200+ Cr eq.\)) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 148.06 334.61 Td (reducing outstanding receivables \() Tj ET
+BT /F1 8.8 Tf 187.10 342.56 Td (coastal cargo book spanning) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 287.21 334.61 Td (DSO) Tj ET
+BT /F2 8.8 Tf 303.20 342.56 Td (15+ enterprise accounts,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 309.37 334.61 Td (\) by) Tj ET
+BT /F1 8.8 Tf 410.62 342.56 Td (cutting DSO by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 327.56 334.61 Td (15%) Tj ET
+BT /F2 8.8 Tf 473.75 342.56 Td (15%,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 348.23 334.61 Td (and maintaining) Tj ET
+BT /F1 8.8 Tf 496.79 342.56 Td (automating) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 414.21 334.61 Td (100% policy and audit) Tj ET
-0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 318.36 Td (compliance) Tj ET
+BT /F2 8.8 Tf 46.50 325.62 Td (Python MIS close) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 98.53 318.36 Td (via automated DocuSign workflows across) Tj ET
+BT /F1 8.8 Tf 122.98 325.62 Td (by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 269.52 318.36 Td (15+ enterprise contracts.) Tj ET
+BT /F2 8.8 Tf 135.62 325.62 Td (30%,) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 158.66 325.62 Td (modeling a) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 204.95 325.62 Td (24% AOP margin-expansion case,) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 351.23 325.62 Td (and enforcing) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 407.92 325.62 Td (100% DocuSign audit compliance.) Tj ET
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 299.60 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 306.32 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 299.60 Td (Commercial Unit-Economics & MIS Automation \(Adani Ports\):) Tj ET
+BT /F2 8.8 Tf 46.50 306.32 Td (EPC Bid Modeling & Variance Automation \(VA Tech Wabag\):) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 312.50 299.60 Td (Built) Tj ET
+BT /F1 8.8 Tf 305.06 306.32 Td (Built) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 332.67 299.60 Td (Python) Tj ET
+BT /F2 8.8 Tf 325.12 306.32 Td (SAP) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 365.78 299.60 Td (financial close and contract-profitability) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 283.35 Td (pipelines cutting leadership MIS turnaround by) Tj ET
+BT /F1 8.8 Tf 346.17 306.32 Td (and Excel PO/BOM cost benchmarks across a) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 233.94 283.35 Td (30%,) Tj ET
+BT /F2 8.8 Tf 46.50 289.38 Td ($15M+ EPC tender pipeline representing ~10% of regional revenue,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 257.11 283.35 Td (and modeled multi-year volume/pricing scenarios in) Tj ET
+BT /F1 8.8 Tf 332.09 289.38 Td (lifting win rates by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 464.43 283.35 Td (Tableau and Excel) Tj ET
+BT /F2 8.8 Tf 406.10 289.38 Td (20%,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 267.11 Td (that uncovered a) Tj ET
+BT /F1 8.8 Tf 429.14 289.38 Td (drove) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 115.97 267.11 Td (24% revenue and margin expansion opportunity) Tj ET
+BT /F2 8.8 Tf 454.15 289.38 Td ($90K+ per initiative) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 323.28 267.11 Td (adopted into the annual operating plan.) Tj ET
+BT /F1 8.8 Tf 538.31 289.38 Td (in) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 46.50 272.44 Td (Lean Six Sigma savings, and automated) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 208.63 272.44 Td (Python) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 241.55 272.44 Td (variance tracking, achieving) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 354.17 272.44 Td (50% faster) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 401.46 272.44 Td (prep and) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 439.35 272.44 Td (33% fewer) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 485.64 272.44 Td (errors for a) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 46.50 255.50 Td (4-member team.) Tj ET
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 248.34 Td (•) Tj ET
+BT /F2 8.8 Tf 37.50 236.20 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 248.34 Td (Supply-Chain Cost Transformation & NEXUS Rollout \(P&G MBA Summer Internship\):) Tj ET
+BT /F2 8.8 Tf 46.50 236.20 Td (Plant Operations & NEXUS Digital Rollout \(Procter & Gamble\):) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 411.01 248.34 Td (Audited plant cost structures and) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 232.09 Td (supplier contracts to reduce operational spend by) Tj ET
+BT /F1 8.8 Tf 312.00 236.20 Td (Deployed the) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 245.40 232.09 Td (30%) Tj ET
+BT /F2 8.8 Tf 367.71 236.20 Td (NEXUS) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 266.07 232.09 Td (alongside) Tj ET
+BT /F1 8.8 Tf 401.13 236.20 Td (reporting platform and vendor resource) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 46.50 219.26 Td (governance across plant operations, cutting recurring site overhead by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 307.16 232.09 Td ($15K in immediate workflow savings,) Tj ET
+BT /F2 8.8 Tf 327.42 219.26 Td (10%,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 468.20 232.09 Td (while deploying) Tj ET
+BT /F1 8.8 Tf 350.46 219.26 Td (operational spend by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 215.85 Td (NEXUS) Tj ET
+BT /F2 8.8 Tf 436.37 219.26 Td (30%,) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 80.11 215.85 Td (digital variance reporting \() Tj ET
+BT /F1 8.8 Tf 459.41 219.26 Td (and lifting QA) Tj ET
+0.15 0.17 0.21 rg
+BT /F1 8.8 Tf 46.50 202.32 Td (productivity by) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 185.90 215.85 Td (10% lower recurring overhead, 20% higher team productivity) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 446.47 215.85 Td (\).) Tj ET
+BT /F2 8.8 Tf 107.15 202.32 Td (20%.) Tj ET
 0.948 0.962 0.984 rg
-36.00 171.17 523.28 14.00 re f
+36.00 157.43 523.28 13.80 re f
 0.07 0.18 0.38 rg
-36.00 171.17 3.50 14.00 re f
+36.00 157.43 3.50 13.80 re f
 0.06 0.16 0.34 rg
-BT /F2 9.1 Tf 44.50 174.97 Td (4. COMMERCIAL RIGOR MEETS EXECUTION SPEED) Tj ET
+BT /F2 9.0 Tf 44.50 161.13 Td (4. MANDATE ALIGNMENT & DIRECT CONTACT) Tj ET
 0.74 0.80 0.88 RG 0.6 w
-36.00 171.17 m 559.28 171.17 l S
+36.00 157.43 m 559.28 157.43 l S
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 153.67 Td (My edge sits in building production finance systems that hold up under enterprise P&L scrutiny while accelerating cross-functional) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 136.86 Td (decisions across) Tj ET
+BT /F1 8.8 Tf 36.00 140.05 Td (Built for mandates across) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.9 Tf 105.34 136.86 Td (Strategic Finance, FP&A, Commercial Pricing / RevOps, and AI Finance Modernization.) Tj ET
+BT /F2 8.8 Tf 139.80 140.05 Td (Strategic Finance, FP&A, Commercial Pricing, BizOps, and AI-Enabled ERP Transformation.) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 478.99 136.86 Td (Available for brief) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 120.05 Td (exploratory conversations across international hubs \(UAE, Germany/NL EU Blue Card, Singapore, Global Remote\) and Tier-1) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.9 Tf 36.00 103.25 Td (global capability leadership.) Tj ET
+BT /F1 8.8 Tf 36.00 122.66 Td (Available for roles across) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 138.80 122.66 Td (UAE, Germany \(EU Blue Card - Anabin H+\), Netherlands \(IND Highly Skilled Migrant\), Singapore,) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.8 Tf 36.00 105.28 Td (Global Remote, and India Tier-1 GCCs.) Tj ET
 0.14 0.26 0.46 rg
-BT /F2 8.8 Tf 37.50 80.84 Td (•) Tj ET
+BT /F2 8.7 Tf 37.50 82.74 Td (•) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 80.84 Td (Direct Contact & Portfolio:) Tj ET
+BT /F2 8.7 Tf 46.50 82.74 Td (Direct Contact & Portfolio:) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 160.41 80.84 Td (Devansh Agrawal |) Tj ET
+BT /F1 8.7 Tf 159.11 82.74 Td (Devansh Agrawal |) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 237.28 80.84 Td (+91-9453493008) Tj ET
+BT /F2 8.7 Tf 235.10 82.74 Td (+91-9453493008) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 307.21 80.84 Td (|) Tj ET
+BT /F1 8.7 Tf 304.23 82.74 Td (|) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 312.24 80.84 Td (dev.agrawal1996@gmail.com) Tj ET
+BT /F2 8.7 Tf 309.20 82.74 Td (dev.agrawal1996@gmail.com) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 437.78 80.84 Td (|) Tj ET
+BT /F1 8.7 Tf 433.31 82.74 Td (|) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 442.81 80.84 Td (linkedin.com/in/devagrwl) Tj ET
+BT /F2 8.7 Tf 438.28 82.74 Td (linkedin.com/in/devagrwl) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 550.84 80.84 Td (|) Tj ET
+BT /F1 8.7 Tf 545.08 82.74 Td (|) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 46.50 64.73 Td (github.com/devansh2396/deterministic-ai-finance-engine) Tj ET
+BT /F2 8.7 Tf 46.50 65.95 Td (devansh2396.github.io) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 288.37 64.73 Td (| Credentials:) Tj ET
+BT /F1 8.7 Tf 143.57 65.95 Td (|) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 343.10 64.73 Td (MBA \(IIT Delhi\), B.Tech. \(NIT Jalandhar\)) Tj ET
+BT /F2 8.7 Tf 148.54 65.95 Td (github.com/devansh2396/deterministic-ai-finance-engine) Tj ET
 0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 512.62 64.73 Td (\(Anabin H+) Tj ET
-0.15 0.17 0.21 rg
-BT /F1 8.8 Tf 46.50 48.63 Td (recognized\),) Tj ET
+BT /F1 8.7 Tf 387.64 65.95 Td (| Credentials:) Tj ET
 0.06 0.12 0.22 rg
-BT /F2 8.8 Tf 97.94 48.63 Td (CFA Level I \(Exam Completed, Results Awaited\)) Tj ET
+BT /F2 8.7 Tf 441.75 65.95 Td (MBA \(IIT Delhi\), B.Tech.) Tj ET
+0.06 0.12 0.22 rg
+BT /F2 8.7 Tf 46.50 49.15 Td (\(NIT Jalandhar\), CFA Level I \(Exam Completed, Results Awaited\)) Tj ET
 endstream
 endobj
 7 0 obj
@@ -280,9 +292,9 @@ xref
 0000000218 00000 n 
 0000000320 00000 n 
 0000000429 00000 n 
-0000011215 00000 n 
+0000011400 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-11367
+11552
 %%EOF
