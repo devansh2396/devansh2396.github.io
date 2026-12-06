@@ -508,5 +508,16 @@
   </footer>
 
   <script src="app.js"></script>
+  <!-- PORTFOLIO_ANALYTICS_START -->
+  <script data-goatcounter="https://devagrwl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script>
+    document.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href$=".pdf"], a[href*="github.com"]') : null;
+      if (a && window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: 'click:' + (a.getAttribute('href') || 'asset'), title: 'Dossier Asset Click', event: true });
+      }
+    });
+  </script>
+<!-- PORTFOLIO_ANALYTICS_END -->
 </body>
 </html>
