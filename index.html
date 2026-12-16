@@ -19,7 +19,8 @@
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#architecture">Architecture</a>
-        <a href="#simulator">Live Bridge</a>
+        <a href="#simulator">Live Sandboxes</a>
+        <a href="#memos">Memos</a>
         <a href="#dossier">Case Studies</a>
         <a href="#experience">Track Record</a>
         <a href="#mobility">Credentials</a>
@@ -165,12 +166,17 @@
     <section id="simulator" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">Interactive Deterministic Model</div>
-          <h2>Executive Volume-Rate-Mix EBITDA Bridge &amp; DSO Cash Simulator</h2>
-          <p>Illustrative $120.0M operating unit baseline ($20.0M EBITDA at 34.0% gross margin). Adjust operating levers to inspect deterministic bridge decomposition with zero rounding drift.</p>
+          <div class="section-kicker">Interactive Deterministic Models</div>
+          <h2>Executive Finance Sandboxes: EBITDA Bridge &amp; SAP Close AI Triage</h2>
+          <p>Test both deterministic models directly in the browser: zero-residual P&amp;L/DSO simulation and materiality-gated SAP close exception triage.</p>
         </div>
 
-        <div class="sim-grid">
+        <div class="tabs" role="tablist" aria-label="Interactive Sandbox Modes">
+          <button class="tab-btn active" type="button" data-sim-target="ebitda-sim">1. EBITDA Bridge &amp; DSO Cash Simulator</button>
+          <button class="tab-btn" type="button" data-sim-target="sap-triage-sim">2. SAP Close &amp; AI Exception Triage Sandbox</button>
+        </div>
+
+        <div data-sim-panel="ebitda-sim" class="sim-grid">
           <div class="card">
             <div class="slider-group">
               <div class="slider-label">
@@ -243,6 +249,118 @@
             <div class="guardrail-note" id="out-guardrail">
               Deterministic Contract Verified.
             </div>
+          </div>
+        </div>
+
+        <div data-sim-panel="sap-triage-sim" class="sim-grid panel-hidden">
+          <div class="card">
+            <div class="slider-group">
+              <div class="slider-label">
+                <label for="sap-scenario">Close Cycle Stress Scenario</label>
+              </div>
+              <select id="sap-scenario" class="sim-select">
+                <option value="fx">FX Revaluation Spike (Multi-Entity Drift)</option>
+                <option value="ic">Unmatched Intercompany Accrual (Period Cutoff)</option>
+                <option value="rebate">Vendor Rebate Cutoff Drift (SAP-Coupa GRN Lag)</option>
+                <option value="clean">Clean Period Close (All Entities Within Band)</option>
+              </select>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <label for="sap-threshold">Controller Materiality Threshold</label>
+                <span class="val" id="val-threshold">$100K</span>
+              </div>
+              <input id="sap-threshold" type="range" min="50" max="500" step="25" value="100" />
+            </div>
+
+            <div class="brief-box" id="sap-agent-brief">
+              <div class="brief-head">
+                <span>Layer 2 &bull; Agentic Exception Triage Brief</span>
+                <span class="status-badge badge-flag" id="sap-audit-badge">Exceptions Flagged</span>
+              </div>
+              <p id="sap-brief-summary" style="margin: 8px 0 10px; font-size: 0.9rem;"></p>
+              <ul class="clean-list" id="sap-brief-bullets" style="margin-top: 6px; font-size: 0.86rem;"></ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <table class="sim-table">
+              <thead>
+                <tr>
+                  <th>SAP Cost Center / GL Line</th>
+                  <th style="text-align:right">Plan</th>
+                  <th style="text-align:right">Actual</th>
+                  <th style="text-align:right">Variance</th>
+                  <th style="text-align:right">Triage</th>
+                </tr>
+              </thead>
+              <tbody id="sap-ledger-rows"></tbody>
+            </table>
+            <div class="guardrail-note" id="sap-contract-note">
+              Layer 1 SQL Ledger Contract: 100% tied ($0.00 unallocated residual). LLM performs zero arithmetic.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="memos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Decision Architecture</div>
+          <h2>Executive Strategy-to-Execution Memos</h2>
+          <p>Structured one-page operating memos showing how finance transformation moves from board design to day-to-day ledger and commercial execution.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Decision Memo Tracks">
+          <button class="tab-btn active" type="button" data-memo-target="memo-erp">1. Multi-Entity ERP &amp; Governance Modernization</button>
+          <button class="tab-btn" type="button" data-memo-target="memo-capital">2. High-Growth Capital Allocation &amp; Deal Desk</button>
+        </div>
+
+        <div data-memo-panel="memo-erp" class="two-col">
+          <div class="card card-dark">
+            <span class="card-badge">Problem &amp; Stakeholder Alignment</span>
+            <h3>Replacing 12-Day Excel Closes Without Breaking Audit Trust</h3>
+            <p>
+              Multi-entity finance organizations rarely fail due to missing BI dashboards; they stall on conflicting master-data definitions, late upstream accruals, and controller skepticism toward black-box automation.
+            </p>
+            <ul class="clean-list">
+              <li><strong>Consensus Rollout:</strong> Run one parallel close cycle side-by-side and automate the two highest-friction reconciliations first so controllership adopts changes voluntarily.</li>
+              <li><strong>Clean-Core ERP Standard:</strong> Lock entity hierarchies and statutory/regulatory data lineage inside SAP S/4HANA Universal Journal rather than brittle custom spreadsheet macros.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="card-badge">Execution Trade-Off &amp; Impact</span>
+            <h3>Phased 180-Day Operating Sequence</h3>
+            <ul class="clean-list">
+              <li><strong>Days 1&ndash;45 (Hard Cutoffs &amp; Ownership):</strong> Assign single-owner Chart of Accounts governance and shift recurring entries to Day -2 soft close (zero new license spend).</li>
+              <li><strong>Days 45&ndash;105 (Deterministic Math):</strong> Automate intercompany and bank matching in Python/SQL against exact SAP postings.</li>
+              <li><strong>Days 105&ndash;180 (Controlled AI Triage):</strong> Surface threshold breaches linked to exact voucher and cost-center IDs, cutting close review effort by ~35%.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div data-memo-panel="memo-capital" class="two-col panel-hidden">
+          <div class="card card-dark">
+            <span class="card-badge">Commercial Problem &amp; Trade-Off</span>
+            <h3>Scaling Revenue Without Easing Payment Terms or Margin</h3>
+            <p>
+              Rapid enterprise expansion often hides working-capital leakage: bespoke Net 60/90 concessions, unapproved discount tiers, and delayed billing milestones erode free cash flow even as bookings rise.
+            </p>
+            <ul class="clean-list">
+              <li><strong>Upfront Deal-Desk Corridors:</strong> Embed margin and payback floors directly into commercial workflows so Sales clears standard quotes without three-week back-and-forth.</li>
+              <li><strong>Milestone-Backed Contracts:</strong> Gate extended credit on verified ERP/DocuSign approval rules before contract signature.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="card-badge">Realized Capital Discipline</span>
+            <h3>Linking Commercial Decisions to Cash Velocity</h3>
+            <ul class="clean-list">
+              <li><strong>15% DSO Compression:</strong> Achieved across a $25M+ multi-account logistics portfolio via upstream SAP and Coupa milestone controls.</li>
+              <li><strong>24% Margin &amp; Revenue Case:</strong> Quantified unit-economics sensitivity directly in the Annual Operating Plan rather than chasing low-margin volume.</li>
+              <li><strong>13-Week Liquidity Visibility:</strong> Connected rolling CRM bookings directly to working-capital covenants for executive weekly reviews.</li>
+            </ul>
           </div>
         </div>
       </div>

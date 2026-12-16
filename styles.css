@@ -551,6 +551,56 @@ input[type="range"] {
   color: var(--ink-700);
 }
 
+.sim-select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--ivory-200);
+  background: var(--ivory-50);
+  color: var(--navy-900);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.brief-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--ivory-50);
+  border: 1px solid var(--ivory-200);
+}
+
+.brief-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--navy-900);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.badge-flag {
+  background: rgba(180, 59, 59, 0.12);
+  color: var(--rose-600);
+}
+
+.badge-ok {
+  background: rgba(22, 121, 79, 0.12);
+  color: var(--emerald-600);
+}
+
 /* PDF & Repository Cards */
 .dossier-grid {
   display: grid;
